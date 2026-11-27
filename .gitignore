@@ -3,6 +3,7 @@
 *.lvlps
 /vip/*.vip
 *.bkp
+.tmp/
 
 # Python
 __pycache__/
@@ -17,6 +18,7 @@ build-egg/
 *.egg-info/
 .installed.cfg
 *.egg
+.vscode/
 
 # Virtual environments
 .env
