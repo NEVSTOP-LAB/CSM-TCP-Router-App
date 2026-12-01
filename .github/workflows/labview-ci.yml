@@ -41,15 +41,6 @@ jobs:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - uses: actions/checkout@v4
 
-      # --- Step 1: Check for broken VIs ---
-      - name: vipm-InstallPackage
-        uses: NEVSTOP-LAB/vipm-InstallPackage@main
-        with:
-          LabVIEW_Version: 2020
-          # Package could be PackageName/PacakgeWithVersion/vipFilePath
-          Package: "GlobalStop"
-          Package1: "JKI TCP Server"
-
       - uses: NEVSTOP-LAB/InstallNevstopPackage@main
         with:
           LabVIEW_Version: 2020
